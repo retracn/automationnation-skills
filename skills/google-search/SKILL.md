@@ -11,7 +11,7 @@ description: Search Google and get results as JSON (title, link, snippet), plus 
 curl "https://automationnation--google-custom-search-api.apify.actor/customsearch/v1?q=best+crm+for+startups&num=10&gl=us" -H "Authorization: Bearer $APIFY_TOKEN"
 ```
 
-Same parameters and JSON as Google's Custom Search JSON API: `q`, `num` (1–10), `start`, `gl`, `hl`, `lr`, `safe`, `dateRestrict` (e.g. `d7`), `siteSearch`, `searchType=image`. Results are in `items[]` with `title`, `link`, `snippet`, `displayLink`. Code that used Google's API can switch by changing the base URL (key and cx are ignored); Python apps can use `pip install google-custom-search-dropin`.
+Same parameters and JSON as Google's Custom Search JSON API: `q`, `num` (1–10), `start`, `gl`, `hl`, `lr`, `safe`, `dateRestrict` (e.g. `d7`), `siteSearch`, `searchType=image`. Results are in `items[]` with `title`, `link`, `snippet`, `displayLink`. Code that used Google's API can switch by changing the base URL (key and cx are ignored); Python apps can use `pip install git+https://github.com/retracn/google-custom-search-dropin`.
 
 ## News, shopping, images
 

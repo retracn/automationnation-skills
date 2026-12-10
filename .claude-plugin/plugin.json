@@ -1,10 +1,40 @@
 {
   "name": "automationnation-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Agent Skills for live web data: Google Trends, YouTube transcripts and search, Google search/news/shopping/images, web pages and PDFs to Markdown, screenshots, flights and hotels, jobs, keyword research. Calls instant HTTP APIs with an Apify token.",
-  "author": { "name": "AutomationNation" },
+  "author": {
+    "name": "AutomationNation"
+  },
   "homepage": "https://retracn.github.io/automationnation-actors/",
   "repository": "https://github.com/retracn/automationnation-skills",
   "license": "MIT",
-  "keywords": ["skills", "web-data", "google-trends", "youtube-transcript", "google-search", "markdown", "flights", "hotels", "jobs", "apify"]
+  "keywords": [
+    "skills",
+    "web-data",
+    "google-trends",
+    "youtube-transcript",
+    "google-search",
+    "markdown",
+    "flights",
+    "hotels",
+    "jobs",
+    "apify"
+  ],
+  "displayName": "AutomationNation Web Data",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "From console.apify.com \u2192 Settings \u2192 API & Integrations. Used only to call the AutomationNation endpoints on Apify; results are billed to this Apify account.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "network": {
+    "hosts": [
+      "*.apify.actor",
+      "api.apify.com",
+      "registry.npmjs.org"
+    ]
+  }
 }

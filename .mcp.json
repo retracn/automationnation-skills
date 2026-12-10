@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "automationnation": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "automationnation-mcp@1.3.0"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

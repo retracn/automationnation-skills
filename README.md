@@ -14,7 +14,7 @@
 
 ## Install
 
-**Claude Code** (as a plugin):
+**Claude Code** (as a plugin, with the MCP server included; it asks for your Apify token):
 
 ```text
 /plugin marketplace add retracn/automationnation-skills
@@ -31,6 +31,12 @@ cp -r automationnation-skills/skills/* ~/.claude/skills/
 **Claude.ai / Claude desktop:** zip a skill's folder and upload it under Settings → Capabilities → Skills.
 
 Then set an Apify API token where the agent runs: `export APIFY_TOKEN=...` (a [free Apify account](https://console.apify.com/sign-up) includes monthly credit; the token is under [Settings → API & Integrations](https://console.apify.com/settings/integrations)). The agent's sandbox needs network access to `*.apify.actor`.
+
+## What this plugin runs and sends
+
+- **Skills** are instructions only. They tell the agent to call `https://automationnation--<name>.apify.actor/...` with `curl`, sending your search terms or URLs and your Apify token as `Authorization: Bearer`.
+- **MCP server**: when installed as a plugin it also starts the open-source [automationnation-mcp](https://github.com/retracn/automationnation-mcp) server (`npx -y automationnation-mcp@1.3.0`, downloaded from registry.npmjs.org). It calls the same endpoints and `api.apify.com` with the token you enter at install (stored by Claude as a secret setting).
+- Nothing else is contacted, and the plugin stores no data. Results are billed per item to your Apify account.
 
 ## Example prompts
 

@@ -1,0 +1,16 @@
+{
+  "name": "automationnation",
+  "owner": {
+    "name": "AutomationNation"
+  },
+  "metadata": {
+    "description": "Live web data skills for agents: Google Trends, YouTube, Google search, web-to-Markdown, flights, hotels, jobs and keywords via instant APIs on Apify."
+  },
+  "plugins": [
+    {
+      "name": "automationnation-skills",
+      "source": "./",
+      "description": "Agent Skills for live web data (Google Trends, YouTube, Google search, web-to-Markdown, flights, hotels, jobs, keywords) via instant APIs on Apify."
+    }
+  ]
+}
